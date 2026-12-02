@@ -1,24 +1,28 @@
 ---
-title:  What do we mean by Multi-space/tenancy?
+title: "TeSSHub: shared service, distinct registries"
 ---
 
 <div class="objective"><p>
-<span class="objname">Objective <strong><span class="u">m</span>TeSS</strong></span>: 
-catalogues are pooled into a shared instance but look to their community as if they have their own catalogue with their own identity.
+<span class="objname"><strong>TeSSHub spaces</strong></span>:
+multiple communities use one managed TeSS service while keeping distinct registries and identities.
 </p></div>
 
 <div class="row">
 <div class="col-12 col-md-6 col-lg-6">
-{% include image.html file="graphic-multi.svg" alt="Graphic of eXchange" class="graphic-objective" %}
+{% include image.html file="graphic-multi.svg" alt="Graphic of multiple training registries in a shared TeSSHub" class="graphic-objective" %}
 </div>
 <div class="col-12 col-md-6 col-lg-6">
 <p>
-A single TeSS instance presents multiple tailored catalogues whose selections of training material are “views”  on a global catalogue. 
-Each community registers, maintains and curates their material for their  members in their own virtual space in the common portal environment. 
+A TeSSHub hosts multiple self-contained spaces, each with its own URL, branding, settings and independently curated materials and events. Public spaces can be discovered in the hub; private spaces restrict access to authorised users.
 </p>
 <p>
-We will show merging of the ELIXIR and PaN-Training portals into one managed instance 
-yet presenting these as apparently independent portals with the benefit of shared content. 
+Sharing the service reduces the hosting and maintenance burden for communities that do not need a separately operated TeSS instance. Spaces can also exchange selected resources using TeSS-X.
 </p>
 </div>
 </div>
+
+## Operational examples
+
+The mTeSS-X project deployed four TeSSHubs: [ELIXIR TeSSHub](https://tesshub.org/), [Helmholtz TeSSHub](https://tesshub.helmholtz.cloud), [CERN HEP Training TeSSHub](https://heptraining.cern.ch/) and [TeSSHub4EOSC](https://tesshub4eosc.eu/). They host or pilot registries for communities including Bioconductor, ELIXIR RDM, PaN-Training, DALIA and OERSI.
+
+See also [how registries exchange resources](./exchange).
