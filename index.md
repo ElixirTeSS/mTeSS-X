@@ -1,66 +1,51 @@
 ---
-title: "mTeSS-X: Scaling training portal federation for RIs through Multi-tenanting and Exchange"
+title: "mTeSS-X: A federated, FAIR-aligned platform for training resources"
 ---
 
-<div class="row">
-  <div class="col-12 col-lg-8">
-    To overcome fragmentation of training resources across Research Infrastructures (RIs)
-    and the Science Clusters, the mTeSS-X project aims to enhance the existing 
-    <a href="https://tess.elixir-europe.org/about"> ELIXIR TeSS platform</a> &mdash; 
-to build an aggregator for training portals like ELIXIR TeSS and 
-    <a href="https://www.panosc.eu/training-catalogue/">PaNOSC training portals</a>
-    &mdash; to natively support federation. 
-    
-    Such a fully-featured open-source multi-tenanted training platform is expected to be an 
-    innovation for building a federation of portals to:
+The mTeSS-X project (2024–2026) addressed the fragmentation of training resources across research infrastructures, science clusters and EOSC communities. Building on the open-source [TeSS platform](https://tess.elixir-europe.org/about), the project demonstrated how training registries can share resources while retaining their own identity, curation and governance.
 
-    <ul>
-      <li> help break down barriers between thematic communities,</li>
-      <li> promote a more cohesive European research community, </li>
-      <li> and promote FAIR and open training.</li>
-     </ul>
-  </div>
-  
-  <div class="col-12 col-lg-4"><img src="images/ri-350x160.svg" alt="Research Infrastructures for life sciences and photo neutron sciences" /></div>
-</div>
+The project delivered two complementary ways to federate registries:
 
-The project strives to support the federation of training catalogues using a multi-tenancy approach, and enabling cross-instance content exchange. 
-This will allow RIs and their communities to maintain tailored catalogues with distinct identities, while simultaneously benefiting from a shared global pool of resources.
+* **TeSSHub spaces** let multiple communities run distinct, branded registries on one managed TeSS service.
+* **TeSS-X** lets independent TeSS and non-TeSS registries exchange metadata using a pull-based protocol.
 
-* [View the project page on the OSCARS website](https://www.oscars-project.eu/projects/mtess-x-scaling-training-portal-federation-ris-through-multi-tenanting-and-exchange)
-* [Learn about the follow-on EOSC Gravity inter-project 'TeSSHub4EOSC'](./tesshub4eosc)
+These approaches can be combined, so communities can choose a model that fits their needs. The project deployed four operational TeSSHubs and piloted the approaches with more than ten national and thematic registries, including ELIXIR, PaN-Training, CERN HEP Training and NFDI’s DALIA.
 
 <div class="row index-splash">
   <div class="col-12 col-md-4 col-lg-4">
-    <h3>Challenge</h3>
-    <p>Fragmentation of resources hampers the reuse of valuable training materials
-      and limits the dissemination of events and learning pathways. <br/>
-      The main challenges of the project are i) to enable the federation of catalogues,
-      ii) support cross-discipline training resource exchange, and iii) celebrate and maintain
-      catalogue unique identity. </p>
+    <h3>Shared registries</h3>
+    <p>TeSSHub spaces provide each community with a distinct registry, URL and identity while sharing a managed service. Spaces can be public or private and retain independent content curation.</p>
   </div>
 
   <div class="col-12 col-md-4 col-lg-4">
-    <h3>Solution</h3>
-    <p>mTeSS-X will extend the TeSS platform by introducing multi-tenancy, allowing
-     multiple communities to maintain distinct training catalogues within a shared
-     instance, while preserving their individual identities. <br />
-     It will also implement TeSS-X plugins to facilitate seamless content exchange between
-     catalogues implemented as separate instances. </p>
+    <h3>Interoperable exchange</h3>
+    <p>TeSS-X uses OAI-PMH and the Training Registry eXchange (TRX) metadata model to let destination registries pull and filter materials and events from other registries, with source provenance retained.</p>
   </div>
 
-  <div class="col-12 col-med-4 col-lg-4">
-    <h3>Scientific Impact</h3>
-    <p>By fostering the federation of interoperable training catalogues, mTeSS-X will
-      significantly enhance the findability, accessibility, and reuse of high-quality training
-      resources (<a href="https://www.go-fair.org/fair-principles/">FAIR principles</a>). </p>
+  <div class="col-12 col-md-4 col-lg-4">
+    <h3>Community-built foundations</h3>
+    <p>More than 30 stakeholders from 20 countries helped shape the pilots and the minimal, schema.org-based <a href="https://github.com/ElixirTeSS/TRX-metadata-model">TRX metadata model</a>, designed to make exchange practical across different registries.</p>
   </div>
 </div>
 
-### Research domains
-Life sciences, Photon/neutron sources-based experimental research
+## Outcomes and next steps
 
-### Partners
+The pilots showed that mirroring registries into spaces is a practical route to onboarding, while cross-registry discovery depends on well-curated metadata. Future work includes shared curation guidance, better metadata registration and enrichment, relevance filters, wider adoption, and sustainable governance for a federated training commons.
+
+* [Learn how multi-space registries work](./multi-space)
+* [Learn how TeSS-X exchange works](./exchange)
+* [Explore TeSSHub4EOSC](./tesshub4eosc)
+* [Read the mTeSS-X final deliverable](https://github.com/user-attachments/files/35758777/mTeSSx.final.deliverable.docx)
+* [View the project page on the OSCARS website](https://www.oscars-project.eu/projects/mtess-x-scaling-training-portal-federation-ris-through-multi-tenanting-and-exchange)
+
+## TeSSHubs developed by the project
+
+* [ELIXIR TeSSHub](https://tesshub.org/)
+* [Helmholtz TeSSHub](https://tesshub.helmholtz.cloud)
+* [CERN HEP Training TeSSHub](https://heptraining.cern.ch/)
+* [TeSSHub4EOSC](https://tesshub4eosc.eu/)
+
+## Project partners
 <div class="row partners">
   <div class="col-6 col-md-3 col-lg-3">
     <a href="https://www.manchester.ac.uk/" title="The University of Manchester"><img src="images/logos/uom.png" alt="The University of Manchester"  /></a>
@@ -78,14 +63,3 @@ Life sciences, Photon/neutron sources-based experimental research
     <a href="https://home.cern/" title="CERN"><img src="images/logos/cern.svg" alt="CERN" /></a>
   </div>
 </div>
-<!--
-[The University of Manchester](https://www.manchester.ac.uk/), [Helmholtz-Zentrum Dresden-Rossendorf](https://www.hzdr.de/db/Cms?pOid=44909&pNid=0&pLang=en), [University of Limerick](https://www.ul.ie/), [University of Tartu](https://ut.ee/en)
--->
-
-### Supporters
-
-[ALBA Synchrotron](https://www.cells.es/en), [Bioconductor](https://bioconductor.org/), [BioFAIR](https://biofair.uk/), [ELIXIR Belgium](https://www.elixir-belgium.org/), [ELIXIR Europe](https://elixir-europe.org/), [Ersilia](https://www.ersilia.io/), [European Synchrotron Radiation Facility (ESRF)](https://esrf.fr/), [Helmholtz Metadata Collaboration (HMC) Hub Matter](https://helmholtz-metadaten.de/en), [OLS](https://we-are-ols.org/)
-
-
-### Project team members
-Carole Goble (Principle Investigator, The University of Manchester), Oliver Knodel (Helmholtz-Zentrum Dresden-Rossendorf), Finn Bacall (The University of Manchester), Phil Reed (The University of Manchester), Munazah Andrabi (The University of Manchester), Kenneth Rioja (CERN), Maria Doyle (University of Limerick), Hedi Peterson (TARTU ULIKOOL)
