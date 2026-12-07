@@ -1,7 +1,7 @@
 subitems:
   - title: Home
     url: /index
-  - title: What do we mean by Multi-space / Multi-tenancy?
+  - title: "mTeSS: shared service, distinct registries"
     url: /multi-space
   - title: "TeSS-X: exchanging training resources between registries"
     url: /exchange
