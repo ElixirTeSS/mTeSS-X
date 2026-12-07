@@ -3,8 +3,10 @@ subitems:
     url: /index
   - title: What do we mean by Multi-space / Multi-tenancy?
     url: /multi-space
-  - title: What do we mean by eXchange?
+  - title: "TeSS-X: exchanging training resources between registries"
     url: /exchange
+  - title: TRX minimum metadata model
+    url: /trx
   - title: Events
     url: /events
   - title: News
@@ -15,7 +17,7 @@ subitems:
     url: /tesshub4eosc
   - title: Contact us
     url: /contact
-  - title: How to get involved
+  - title: Join the TeSS community
     url: /get-involved
 
   

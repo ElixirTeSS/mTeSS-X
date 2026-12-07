@@ -1,10 +1,6 @@
 ---
-title: Events
+title: Project events archive
 ---
 
-{% include events.html  title=true event_type="upcoming_event" truncate=true  %}
-
-
-
-## Past events
+The mTeSS-X project events took place between 2024 and 2026. This page is an archive of its focus group meetings and workshops.
 {% include events.html event_type="past_event"  %}
