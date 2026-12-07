@@ -4,7 +4,7 @@ title: "TeSSHub4EOSC: training registry for EOSC nodes and science clusters"
 ---
 
 
-**TeSSHub4EOSC** was selected under the [EOSC Gravity programme](https://eosc.eu/eosc-gravity), which supports preparatory work for the EOSC Federation. Led by Prof. Carole Goble (ELIXIR-UK) and Oliver Knodel (Helmholtz-Zentrum Dresden-Rossendorf), the project is a partnership between The University of Manchester and HZDR, with supporting partners across scientific disciplines.
+**TeSSHub4EOSC** was selected under the [EOSC Gravity programme](https://eosc.eu/eosc-gravity), which supports preparatory work for the EOSC Federation. Led by Prof. Carole Goble (ELIXIR-UK) and Oliver Knodel (Helmholtz-Zentrum Dresden-Rossendorf), and coordinated by Phil Reed (ELIXIR-UK), the project is a partnership between The University of Manchester and HZDR, with supporting partners across scientific disciplines. Further project team members included Martin Voigt, Finn Bacall and Munazah Andrabi.
 
 {% include image.html file="logos/tesshub4eosc.png" alt="Logo for TeSSHub4EOSC" %}
 
@@ -20,14 +20,15 @@ The project is a follow-on to mTeSS-X under the EOSC Gravity programme. Sustaine
 
 ## Scientific Impact
 
-TeSSHub4EOSC contributes to EOSC Federation goals by piloting interoperable discovery of training resources while allowing Nodes and communities to retain distinct registries. It complements a federated system of TeSSHubs and standalone registries rather than requiring every community to use one central catalogue.
+TeSSHub4EOSC directly supports EU Open Science policy and EOSC Federation objectives by tackling three critical priorities: data interoperability, FAIR compliance, and cross-disciplinary training access. 
+The project aligns with the EU’s Digital Decade targets and the European Research Area (ERA) Policy Agenda, both of which call for seamless access to research data and infrastructures. 
+By consolidating fragmented training resources into a unified, FAIR-aligned catalogue, it ensures that training materials are findable, accessible, interoperable, and reusable across European research infrastructures.
 
+## Visualisation
 
-## Explore the TeSSHubs
+{% include image.html file="tesshub-graphic.png" alt="Graphic of TeSSHub relationships" class="" %}
+The image above shows a graphical representation of the relationshop between TeSSHub instances.
 
-The mTeSS-X project developed four operational hubs, with different thematic, national and EOSC scopes:
-
-* [ELIXIR TeSSHub](https://tesshub.org/)
-* [Helmholtz TeSSHub](https://tesshub.helmholtz.cloud)
-* [CERN HEP Training TeSSHub](https://heptraining.cern.ch/)
-* [TeSSHub4EOSC](https://tesshub4eosc.eu/)
+- [ELIXIR TeSSHub](https://tesshub.org/) is the home of [ELIXIR TeSS](https://tess.elixir-europe.org/). It has Spaces for [PaN-Training](https://pan-training.tesshub.org/) and [Bioconductor](https://bioconductor.tesshub.org/).
+- [PaN-Training TeSSHub](https://pan-training.tesshub.hzdr.de/) is the home of PaN-Training. It has Spaces for ELIXIR, [DALIA](https://dalia.tesshub.hzdr.de/), [OERSI](https://oersi.tesshub.hzdr.de/) and others.
+- [TeSSHub4EOSC](https://tesshub4eosc.eu/) is an outcome of the TeSSHub4EOSC project. It has Spaces for EOSC Nodes including PaNOSC, CERN, and a curated set of national and infrastructure Nodes. (The graphic shows SURF/Netherlands as one possibility.)

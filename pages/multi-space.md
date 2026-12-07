@@ -1,9 +1,10 @@
 ---
-title: "TeSSHub: shared service, distinct registries"
+title: "mTeSS: shared service, distinct registries"
+toc: false
 ---
 
 <div class="objective"><p>
-<span class="objname"><strong>TeSSHub spaces</strong></span>:
+<span class="objname"><strong>mTeSS spaces</strong></span>:
 multiple communities use one managed TeSS service while keeping distinct registries and identities.
 </p></div>
 

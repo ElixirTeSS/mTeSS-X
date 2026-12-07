@@ -1,9 +1,10 @@
 ---
 title: "TeSS-X: exchanging training resources between registries"
+toc: false
 ---
 
 <div class="objective"><p>
-<span class="objname"><strong>TeSS-X</strong></span>:
+<span class="objname"><strong>TeSS-<span class="u">X</span></strong></span>:
 independent registries pull selected training resources from one another.
 </p></div>
 
@@ -16,7 +17,7 @@ independent registries pull selected training resources from one another.
 TeSS-X uses OAI-PMH to let a destination registry harvest metadata from a source. The source does not push records. A destination can configure filters to select relevant materials and events, and schedule regular synchronisation.
 </p>
 <p>
-The Training Registry eXchange (TRX) metadata model provides a shared, schema.org-based description for exchange. Each harvested record retains its provenance and identifiers. The protocol can also connect TeSS registries to non-TeSS registries that expose OAI-PMH.
+The [Training Registry eXchange (TRX) metadata model](trx) provides a shared, schema.org-based description for exchange. Each harvested record retains its provenance and identifiers. The protocol can also connect TeSS registries to non-TeSS registries that expose OAI-PMH.
 </p>
 </div>
 </div>

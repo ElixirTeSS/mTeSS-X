@@ -1,13 +1,20 @@
 ---
-title: "mTeSS-X: A federated, FAIR-aligned platform for training resources"
+title: "mTeSS-X: Scaling training portal federation for RIs through Multi-tenanting and Exchange"
+toc: false
 ---
 
-The mTeSS-X project (2024–2026) addressed the fragmentation of training resources across research infrastructures, science clusters and EOSC communities. Building on the open-source [TeSS platform](https://tess.elixir-europe.org/about), the project demonstrated how training registries can share resources while retaining their own identity, curation and governance.
-
-The project delivered two complementary ways to federate registries:
-
-* **TeSSHub spaces** let multiple communities run distinct, branded registries on one managed TeSS service.
-* **TeSS-X** lets independent TeSS and non-TeSS registries exchange metadata using a pull-based protocol.
+<div class="row">
+  <div class="col-12 col-lg-8">
+    <p>The mTeSS-X project (2024–2026) addressed the fragmentation of training resources across research infrastructures, science clusters and EOSC communities. Building on the open-source <a href="https://tess.elixir-europe.org/about">TeSS platform</a>, and its deployment in <a href="https://tess.elixir-europe.org/about">ELIXIR</a> and <a href="https://www.panosc.eu/training-catalogue/">PaNOSC</a>, the project demonstrated how training registries can share resources while retaining their own identity, curation and governance.
+     </p>
+    <p>The project delivered two complementary ways to federate registries:</p>
+    <ul>
+        <li><b>mTeSS spaces</b> let multiple communities run distinct, branded registries on one managed TeSS service.</li>
+        <li><b>TeSS-X</b> lets independent TeSS and non-TeSS registries exchange metadata using a pull-based protocol.</li>
+    </ul>
+  </div>  
+  <div class="col-12 col-lg-4"><img src="images/ri-350x160.svg" alt="Research Infrastructures for life sciences and photo neutron sciences" /></div>
+</div>
 
 These approaches can be combined, so communities can choose a model that fits their needs. The project deployed four operational TeSSHubs and piloted the approaches with more than ten national and thematic registries, including ELIXIR, PaN-Training, CERN HEP Training and NFDI’s DALIA.
 
@@ -24,7 +31,7 @@ These approaches can be combined, so communities can choose a model that fits th
 
   <div class="col-12 col-md-4 col-lg-4">
     <h3>Community-built foundations</h3>
-    <p>More than 30 stakeholders from 20 countries helped shape the pilots and the minimal, schema.org-based <a href="https://github.com/ElixirTeSS/TRX-metadata-model">TRX metadata model</a>, designed to make exchange practical across different registries.</p>
+    <p>More than 30 stakeholders from 20 countries helped shape the pilots and the minimal, schema.org-based <a TRX metadata model, designed to make exchange practical across different registries.</p>
   </div>
 </div>
 
@@ -34,8 +41,9 @@ The pilots showed that mirroring registries into spaces is a practical route to 
 
 * [Learn how multi-space registries work](./multi-space)
 * [Learn how TeSS-X exchange works](./exchange)
+* [Learn how the minimum metadata model works](./trx)
 * [Explore TeSSHub4EOSC](./tesshub4eosc)
-* [Read the mTeSS-X final deliverable](https://github.com/user-attachments/files/35758777/mTeSSx.final.deliverable.docx)
+* [Read the mTeSS-X final deliverable](https://doi.org/10.5281/zenodo.24836731)
 * [View the project page on the OSCARS website](https://www.oscars-project.eu/projects/mtess-x-scaling-training-portal-federation-ris-through-multi-tenanting-and-exchange)
 
 ## TeSSHubs developed by the project
@@ -63,3 +71,15 @@ The pilots showed that mirroring registries into spaces is a practical route to 
     <a href="https://home.cern/" title="CERN"><img src="images/logos/cern.svg" alt="CERN" /></a>
   </div>
 </div>
+
+<!--
+[The University of Manchester](https://www.manchester.ac.uk/), [Helmholtz-Zentrum Dresden-Rossendorf](https://www.hzdr.de/db/Cms?pOid=44909&pNid=0&pLang=en), [University of Limerick](https://www.ul.ie/), [University of Tartu](https://ut.ee/en)
+-->
+
+### Supporters
+
+[ALBA Synchrotron](https://www.cells.es/en), [Bioconductor](https://bioconductor.org/), [BioFAIR](https://biofair.uk/), [ELIXIR Belgium](https://www.elixir-belgium.org/), [ELIXIR Europe](https://elixir-europe.org/), [Ersilia](https://www.ersilia.io/), [European Synchrotron Radiation Facility (ESRF)](https://esrf.fr/), [Helmholtz Metadata Collaboration (HMC) Hub Matter](https://helmholtz-metadaten.de/en), [OLS](https://we-are-ols.org/)
+
+
+### Project team members
+Carole Goble (Principle Investigator, The University of Manchester), Oliver Knodel (Helmholtz-Zentrum Dresden-Rossendorf), Finn Bacall (The University of Manchester), Phil Reed (The University of Manchester), Munazah Andrabi (The University of Manchester), Kenneth Rioja (CERN), Maria Doyle (University of Limerick), Hedi Peterson (TARTU ULIKOOL)
