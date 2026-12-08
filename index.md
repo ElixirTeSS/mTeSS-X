@@ -21,7 +21,7 @@ These approaches can be combined, so communities can choose a model that fits th
 <div class="row index-splash">
   <div class="col-12 col-md-4 col-lg-4">
     <h3>Shared registries</h3>
-    <p>TeSSHub spaces provide each community with a distinct registry, URL and identity while sharing a managed service. Spaces can be public or private and retain independent content curation.</p>
+    <p>mTeSS and TeSSHub spaces provide each community with a distinct registry, URL and identity while sharing a managed service. Spaces can be public or private and retain independent content curation.</p>
   </div>
 
   <div class="col-12 col-md-4 col-lg-4">
@@ -31,7 +31,7 @@ These approaches can be combined, so communities can choose a model that fits th
 
   <div class="col-12 col-md-4 col-lg-4">
     <h3>Community-built foundations</h3>
-    <p>More than 30 stakeholders from 20 countries helped shape the pilots and the minimal, schema.org-based <a TRX metadata model, designed to make exchange practical across different registries.</p>
+    <p>More than 30 stakeholders from 20 countries helped shape the pilots and the minimal, schema.org-based TRX metadata model, designed to make exchange practical across different registries.</p>
   </div>
 </div>
 
